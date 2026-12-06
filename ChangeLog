@@ -17,6 +17,8 @@
  * Removed deprecated ProcessSample.setField(Field, int) in favor of ProcessSample.setField(int, Field)
  * Removed deprecated viewer.PlotDesign
  * Added pointwise first/total Sobol indices for scalar vector-to-field chaos surrogates
+ * Added MaximumLikelihoodFactory::build(Sample, Point) and MaximumLikelihoodFactory::buildParameter(Sample, Point) for weighted maximum likelihood
+ * Added a fallback to MaximumLikelihoodFactory when the optimization of the log likelihood yields an empty or fully penalized optimum, with a MultiStart of the configured solver over low discrepancy starting points in the optimization bounds when MaximumLikelihoodFactory::setUseMultiStart() is set, and with a derivative free Cobyla retry otherwise
 
 === Documentation ===
 
