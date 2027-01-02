@@ -117,6 +117,7 @@ from openturns.model_copula import ArchimedeanCopulaFactory
 %include Nelsen7Copula.i
 %include Nelsen8Copula.i
 %include GenestGhoudiCopula.i
+%include GenestGhoudiCopulaFactory.i
 %include Nelsen9Copula.i
 %include Nelsen10Copula.i
 %include Nelsen11Copula.i
@@ -125,6 +126,14 @@ from openturns.model_copula import ArchimedeanCopulaFactory
 %include Nelsen14Copula.i
 %include Nelsen15Copula.i
 %include GumbelBarnettCopula.i
+%include Nelsen15CopulaFactory.i
+%include Nelsen10CopulaFactory.i
+%include Nelsen14CopulaFactory.i
+%include Nelsen13CopulaFactory.i
+%include Nelsen12CopulaFactory.i
+%include Nelsen11CopulaFactory.i
+%include Nelsen9CopulaFactory.i
+%include Nelsen8CopulaFactory.i
 %include Nelsen7CopulaFactory.i
 %include Nelsen6CopulaFactory.i
 %include Nelsen5CopulaFactory.i

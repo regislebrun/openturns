@@ -235,12 +235,21 @@ ot_add_python_module(experimental experimental_module.i
                      Nelsen1CopulaFactory.i Nelsen1CopulaFactory_doc.i
                      Joe93CopulaFactory.i Joe93CopulaFactory_doc.i
                      GumbelBarnettCopulaFactory.i GumbelBarnettCopulaFactory_doc.i
+                     Nelsen15CopulaFactory.i Nelsen15CopulaFactory_doc.i
+                     Nelsen10CopulaFactory.i Nelsen10CopulaFactory_doc.i
+                     Nelsen14CopulaFactory.i Nelsen14CopulaFactory_doc.i
+                     Nelsen13CopulaFactory.i Nelsen13CopulaFactory_doc.i
+                     Nelsen12CopulaFactory.i Nelsen12CopulaFactory_doc.i
+                     Nelsen11CopulaFactory.i Nelsen11CopulaFactory_doc.i
+                     Nelsen9CopulaFactory.i Nelsen9CopulaFactory_doc.i
+                     Nelsen8CopulaFactory.i Nelsen8CopulaFactory_doc.i
                      Nelsen7CopulaFactory.i Nelsen7CopulaFactory_doc.i
                      Nelsen6CopulaFactory.i Nelsen6CopulaFactory_doc.i
                      Nelsen5CopulaFactory.i Nelsen5CopulaFactory_doc.i
                      Nelsen4CopulaFactory.i Nelsen4CopulaFactory_doc.i
                      Nelsen2CopulaFactory.i Nelsen2CopulaFactory_doc.i
                      Nelsen3CopulaFactory.i Nelsen3CopulaFactory_doc.i
+                     GenestGhoudiCopulaFactory.i GenestGhoudiCopulaFactory_doc.i
                      Joe93Copula.i Joe93Copula_doc.i
                      Nelsen2Copula.i Nelsen2Copula_doc.i
                      Nelsen3Copula.i Nelsen3Copula_doc.i

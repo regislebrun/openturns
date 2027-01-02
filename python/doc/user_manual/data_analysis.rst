@@ -191,6 +191,7 @@ Building copulas from samples
 
     :template: DistributionFactory.rst_t
 
+    experimental.GenestGhoudiCopulaFactory
     experimental.GumbelBarnettCopulaFactory
     experimental.Joe93CopulaFactory
     experimental.Nelsen1CopulaFactory
@@ -200,6 +201,14 @@ Building copulas from samples
     experimental.Nelsen5CopulaFactory
     experimental.Nelsen6CopulaFactory
     experimental.Nelsen7CopulaFactory
+    experimental.Nelsen8CopulaFactory
+    experimental.Nelsen9CopulaFactory
+    experimental.Nelsen10CopulaFactory
+    experimental.Nelsen11CopulaFactory
+    experimental.Nelsen12CopulaFactory
+    experimental.Nelsen13CopulaFactory
+    experimental.Nelsen14CopulaFactory
+    experimental.Nelsen15CopulaFactory
 
 Statistical tests
 =================
