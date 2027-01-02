@@ -222,6 +222,7 @@ ot_add_python_module(dist_bundle2 dist_bundle2_module.i
 ot_add_python_module(experimental experimental_module.i
                      ChristoffelDistribution.i ChristoffelDistribution_doc.i
                      CumulativeDistributionNetworkFactory.i CumulativeDistributionNetworkFactory_doc.i
+                     GumbelBarnettCopula.i GumbelBarnettCopula_doc.i
                      Kent.i Kent_doc.i
                      KentFactory.i KentFactory_doc.i
                      MarginalUniformOrderStatistics.i MarginalUniformOrderStatistics_doc.i
@@ -230,6 +231,17 @@ ot_add_python_module(experimental experimental_module.i
                      MultivariatePolya.i MultivariatePolya_doc.i
                      MultivariatePolyaFactory.i MultivariatePolyaFactory_doc.i
                      MultivariateUniform.i MultivariateUniform_doc.i
+                     Nelsen1Copula.i Nelsen1Copula_doc.i
+                     Joe93Copula.i Joe93Copula_doc.i
+                     Nelsen2Copula.i Nelsen2Copula_doc.i
+                     Nelsen3Copula.i Nelsen3Copula_doc.i
+                     Nelsen4Copula.i Nelsen4Copula_doc.i
+                     Nelsen5Copula.i Nelsen5Copula_doc.i
+                     Nelsen6Copula.i Nelsen6Copula_doc.i
+                     Nelsen7Copula.i Nelsen7Copula_doc.i
+                     Nelsen8Copula.i Nelsen8Copula_doc.i
+                     GenestGhoudiCopula.i GenestGhoudiCopula_doc.i
+                     Nelsen9Copula.i Nelsen9Copula_doc.i
                      MultivariateUniformFactory.i MultivariateUniformFactory_doc.i
                      PiecewiseLinearDistribution.i PiecewiseLinearDistribution_doc.i
                      TruncatedDistributionFactory.i TruncatedDistributionFactory_doc.i
