@@ -232,6 +232,15 @@ ot_add_python_module(experimental experimental_module.i
                      MultivariatePolyaFactory.i MultivariatePolyaFactory_doc.i
                      MultivariateUniform.i MultivariateUniform_doc.i
                      Nelsen1Copula.i Nelsen1Copula_doc.i
+                     Nelsen1CopulaFactory.i Nelsen1CopulaFactory_doc.i
+                     Joe93CopulaFactory.i Joe93CopulaFactory_doc.i
+                     GumbelBarnettCopulaFactory.i GumbelBarnettCopulaFactory_doc.i
+                     Nelsen7CopulaFactory.i Nelsen7CopulaFactory_doc.i
+                     Nelsen6CopulaFactory.i Nelsen6CopulaFactory_doc.i
+                     Nelsen5CopulaFactory.i Nelsen5CopulaFactory_doc.i
+                     Nelsen4CopulaFactory.i Nelsen4CopulaFactory_doc.i
+                     Nelsen2CopulaFactory.i Nelsen2CopulaFactory_doc.i
+                     Nelsen3CopulaFactory.i Nelsen3CopulaFactory_doc.i
                      Joe93Copula.i Joe93Copula_doc.i
                      Nelsen2Copula.i Nelsen2Copula_doc.i
                      Nelsen3Copula.i Nelsen3Copula_doc.i
@@ -242,6 +251,12 @@ ot_add_python_module(experimental experimental_module.i
                      Nelsen8Copula.i Nelsen8Copula_doc.i
                      GenestGhoudiCopula.i GenestGhoudiCopula_doc.i
                      Nelsen9Copula.i Nelsen9Copula_doc.i
+                     Nelsen10Copula.i Nelsen10Copula_doc.i
+                     Nelsen11Copula.i Nelsen11Copula_doc.i
+                     Nelsen12Copula.i Nelsen12Copula_doc.i
+                     Nelsen13Copula.i Nelsen13Copula_doc.i
+                     Nelsen14Copula.i Nelsen14Copula_doc.i
+                     Nelsen15Copula.i Nelsen15Copula_doc.i
                      MultivariateUniformFactory.i MultivariateUniformFactory_doc.i
                      PiecewiseLinearDistribution.i PiecewiseLinearDistribution_doc.i
                      TruncatedDistributionFactory.i TruncatedDistributionFactory_doc.i
